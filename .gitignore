@@ -1,0 +1,16 @@
+# Aptos Move project gitignore
+build/
+.aptos/
+.env
+
+# Wallet and Private Keys
+*.key
+*.pem
+private_keys.txt
+wallet.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store

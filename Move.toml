@@ -1,0 +1,15 @@
+[package]
+name = "Secure-Doctor-Patient-Messaging"
+version = "1.1.0"
+authors = []
+
+[addresses]
+MyModule = "0xdc760ebe20ead26d97acbdc1f0feeeed3a6cdb37a6a4917495a126be98b2b317"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
